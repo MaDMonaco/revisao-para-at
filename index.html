@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>Revisão AT</title>
+</head>
+<body>
+    <header>
+        <h1>Site de Revisão</h1>
+        <a href="#Multiplos"></a>
+        <a href="#Intervalo"></a>
+        <a href="#Divisores"></a>
+    </header>
+    <section id="Multiplos">
+        <h1>Contagem de Múltiplos</h1>
+        <p>Insira abaixo o número do qual deseja os múltiplos: </p>
+        <input type="number" id="M" placeholder="Insira o número">
+        <p>Insira abaixo o número máximo, para definir o intervalo: </p>
+        <input type="number" id="N" placeholder="Insira o número">
+        <input type="button" value="Calcular" onclick="Multiplos()">
+        <p id="RMultiplos"></p>
+    </section>
+    <section id="Intervalo">
+        <h1>Intervalo com salto personalizado</h1>
+        <p>Insira abaixo o número de início: </p>
+        <input type="number" id="I" placeholder="Insira o número">
+        <p>Insira abaixo o número de fim: </p>
+        <input type="number" id="F" placeholder="Insira o número">
+        <p>Insira abaixo o número de passo: </p>
+        <input type="number" id="P" placeholder="Insira o número">
+        <input type="button" value="Calcular" onclick="Intervalo()">
+        <p id="RIntervalo"></p>
+    </section>
+    <section id="Divisores">
+        <h1>Divisores de um número</h1>
+        <p>Insira abaixo o número do qual deseja os divisores: </p>
+        <input type="number" id="D" placeholder="Insira o número">
+        <input type="button" value="Calcular" onclick="Divisores()">
+        <p id="RDivisores"></p>
+    </section>
+    <script src="JS/script.js"></script>
+</body>
+</html>

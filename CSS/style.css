@@ -1,0 +1,20 @@
+*{
+    margin: 0%;
+    top: 0%;
+}
+h1{
+    color: rgb(38, 41, 42);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#Multiplos{
+    background-color: rgb(91, 164, 182);
+    display: block;
+}
+#Intervalo{
+    background-color: rgb(91, 182, 152);
+    display: block;
+}
+#Divisores{
+    background-color: rgb(91, 182, 109);
+    display: block;
+}
